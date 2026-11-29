@@ -5,6 +5,7 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Preprocessing-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Dataset](https://img.shields.io/badge/Kaggle-Electric%20Motor%20Temp-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/wkirgsn/electric-motor-temperature)
 
+
 A deep learning regression pipeline built with **PyTorch** to predict **Permanent Magnet (`pm`) temperature** in Permanent Magnet Synchronous Motors (PMSMs) using time-series operational and sensor telemetry.
 
 ---
