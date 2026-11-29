@@ -1,4 +1,4 @@
-# ⚡ Electric Motor Temperature Prediction Using Deep Learning
+#  Electric Motor Temperature Prediction Using Deep Learning
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
