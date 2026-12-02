@@ -23,6 +23,7 @@ A deep learning regression pipeline built with **PyTorch** to predict **Permanen
 
 ---
 
+
 ## 🎯 Project Overview
 
 Accurate thermal monitoring of electric motors is critical in **Electric Vehicles (EVs)** and industrial drive systems to:
